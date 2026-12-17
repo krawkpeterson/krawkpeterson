@@ -11,8 +11,6 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/krawkpeterson/SurvivalHorror">Blackbriar</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/krawkpeterson/ZIP-Code-World-Generator">Ashen County</a>
-  &nbsp;·&nbsp;
   <a href="https://krawkpeterson.github.io/GoblinShooter/">Play KRAWK</a>
 </p>
 
@@ -26,14 +24,6 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/krawkpeterson/ZIP-Code-World-Generator">
-        <img src="./assets/work/ashen-county.jpg" alt="Ashen County — Yuba City street generated from ZIP 95993" width="100%"/>
-      </a>
-      <h3><a href="./projects/ashen-county.md">Ashen County</a></h3>
-      <p>Type a US ZIP. Get a walkable county — real elevation, OSM roads and buildings, aerial tint, and a place you recognize without a 1:1 replica.</p>
-      <p><sub>Godot 4.7 · Forward+ · Terrarium · OpenStreetMap · USGS</sub></p>
-    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/krawkpeterson/SurvivalHorror">
         <img src="./assets/work/blackbriar.jpg" alt="Blackbriar, a foggy settlement at the edge of the hollow" width="100%"/>
